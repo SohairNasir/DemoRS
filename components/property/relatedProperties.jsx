@@ -1,6 +1,5 @@
-import { ProjectCard } from '@/components/shared/projectCard'
-import { properties } from '@/lib/properties'
-import { getOtherProperties } from '../../lib/properties'
+import { ProjectCard } from '@/components/shared/projectCard.jsx'
+import { getOtherProperties } from '../../lib/properties.jsx'
 
 export function RelatedProperties({ property }) {
   const others = getOtherProperties(property.slug)

@@ -1,6 +1,5 @@
 "use client ";
 import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
-import { properties } from "@/lib/properties";
 import { random } from "nano-crypto";
 
 export const projects = [
