@@ -1,3 +1,4 @@
+import Link from 'next/link'
 const navigation = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
@@ -10,14 +11,14 @@ function SiteHeader() {
   return (
     <header className="site-header hero-surface">
       <div className="site-container flex items-center justify-between gap-6">
-        <a className="wordmark" href="#home" aria-label="Lugar home">LUGAR<span>.</span></a>
+        <Link className="wordmark" href="/#home" aria-label="Lugar home">LUGAR<span>.</span></Link>
         <nav className="desktop-nav" aria-label="Main navigation">
-          {navigation.map((item) => <a key={item.href} href={item.href}>{item.label}</a>)}
+          {navigation.map((item) => <Link key={item.href} href={`/${item.href}`}>{item.label}</Link>)}
         </nav>
         <details className="mobile-nav">
           <summary aria-label="Open navigation"><span></span><span></span></summary>
           <nav aria-label="Mobile navigation">
-            {navigation.map((item) => <a key={item.href} href={item.href}>{item.label}</a>)}
+            {navigation.map((item) => <Link key={item.href} href={`/${item.href}`}>{item.label}</Link>)}
           </nav>
         </details>
       </div>
